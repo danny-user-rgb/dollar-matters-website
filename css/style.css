@@ -267,7 +267,11 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   color: var(--blue-link);
   border: 2px solid var(--blue-link);
 }
-.btn-outline-dark:hover { background: var(--blue-link); color: var(--white); }
+.btn-outline-dark:hover,
+.btn-outline-dark:active,
+.btn-outline-dark:focus-visible { background: var(--navy); border-color: var(--navy); color: var(--white); }
+.btn-primary:active,
+.btn-primary:focus-visible { background: var(--navy); border-color: var(--navy); color: var(--white); }
 
 .btn-outline-white {
   background: transparent;
@@ -1351,7 +1355,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   line-height: 1.15;
   letter-spacing: -0.01em;
   font-weight: 500;
-  color: var(--navy);
+  color: var(--black);
   margin: 0 0 24px;
 }
 .home .section-heading { margin-bottom: 12px; }
@@ -1365,7 +1369,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 
 /* Learn is on white now, so it reads as a quiet section like the others */
 .home .learn-promo { color: var(--gray-800); }
-.home .learn-promo-heading { color: var(--navy); }
+.home .learn-promo-heading { color: var(--black); }
 
 /* One corner radius for photos, screenshots and cards */
 .home .value-prop-image { border-radius: var(--r); }
