@@ -1361,7 +1361,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 /* Matching two-column sections: text on the left, image on the right */
 .home .value-prop-inner,
 .home .learn-promo-inner { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); align-items: center; }
-.home .learn-promo-inner { grid-template-columns: 1fr 1.05fr; }
+.home .learn-promo-inner { grid-template-columns: 1fr 1fr; }
 
 /* Learn is on white now, so it reads as a quiet section like the others */
 .home .learn-promo { color: var(--gray-800); }
