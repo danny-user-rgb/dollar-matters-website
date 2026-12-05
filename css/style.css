@@ -44,6 +44,7 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+h1, h2, h3, h4 { font-weight: 500; }
 a { color: var(--blue-link); text-decoration: underline; }
 a:hover { color: var(--blue); }
 img { max-width: 100%; display: block; }
@@ -96,6 +97,10 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 
 /* Nav */
 .main-nav { flex: 1; }
+@media (min-width: 901px) {
+  .main-nav .nav-list { justify-content: center; }
+  .header-actions { margin-left: 0; }
+}
 .nav-list {
   display: flex;
   gap: 0;
