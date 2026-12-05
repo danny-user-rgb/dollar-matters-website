@@ -208,8 +208,8 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 }
 .dropdown-feature-title {
   font-family: var(--font-serif);
-  font-size: 19px;
-  font-weight: 700;
+  font-size: 21.28px;
+  font-weight: 500;
   color: var(--white);
   line-height: 1.3;
   position: relative;
@@ -472,8 +472,8 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 }
 .hero-headline {
   font-family: var(--font-serif);
-  font-size: clamp(2.4rem, 5vw, 4rem);
-  font-weight: 700;
+  font-size: clamp(2.69rem, 5vw, 4.48rem);
+  font-weight: 500;
   color: var(--white);
   line-height: 1.15;
   margin-bottom: 28px;
@@ -609,8 +609,8 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 }
 .value-prop-headline {
   font-family: var(--font-serif);
-  font-size: clamp(2rem, 3vw, 2.8rem);
-  font-weight: 700;
+  font-size: clamp(2.24rem, 3vw, 3.14rem);
+  font-weight: 500;
   color: var(--black);
   margin-bottom: 32px;
   line-height: 1.2;
@@ -660,8 +660,8 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 }
 .section-heading {
   font-family: var(--font-serif);
-  font-size: clamp(1.6rem, 2.5vw, 2.2rem);
-  font-weight: 700;
+  font-size: clamp(1.79rem, 2.5vw, 2.46rem);
+  font-weight: 500;
   color: var(--black);
   margin-bottom: 8px;
 }
@@ -734,8 +734,8 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 }
 .stat-number {
   font-family: var(--font-serif);
-  font-size: clamp(2rem, 3vw, 2.8rem);
-  font-weight: 700;
+  font-size: clamp(2.24rem, 3vw, 3.14rem);
+  font-weight: 500;
   color: var(--white);
   line-height: 1.1;
 }
@@ -822,8 +822,8 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 
 .footer-group-title {
   font-family: var(--font-serif);
-  font-size: 14px;
-  font-weight: 700;
+  font-size: 15.68px;
+  font-weight: 500;
   color: var(--white);
   margin-bottom: 12px;
   margin-top: 28px;
@@ -857,8 +857,8 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 }
 .footer-follow {
   font-family: var(--font-serif);
-  font-size: 14px;
-  font-weight: 700;
+  font-size: 15.68px;
+  font-weight: 500;
   color: var(--white);
   margin-bottom: 16px;
 }
@@ -1023,7 +1023,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 }
 .page-hero h1 {
   font-family: var(--font-serif);
-  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-size: clamp(2.02rem, 3vw, 2.91rem);
   color: var(--white);
   margin-bottom: 10px;
 }
@@ -1052,8 +1052,8 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .glossary-letter-section { margin-bottom: 56px; }
 .glossary-letter-heading {
   font-family: var(--font-serif);
-  font-size: 2rem;
-  font-weight: 700;
+  font-size: 2.24rem;
+  font-weight: 500;
   color: var(--navy);
   padding-bottom: 12px;
   border-bottom: 2px solid var(--navy);
@@ -1091,7 +1091,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .inner-page { padding: 64px 0 80px; }
 .inner-page h2 {
   font-family: var(--font-serif);
-  font-size: 1.8rem;
+  font-size: 2.02rem;
   color: var(--navy);
   margin: 40px 0 14px;
 }
@@ -1257,8 +1257,8 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 }
 .learn-promo-heading {
   font-family: var(--font-serif);
-  font-size: clamp(2rem, 3vw, 2.8rem);
-  font-weight: 700;
+  font-size: clamp(2.24rem, 3vw, 3.14rem);
+  font-weight: 500;
   line-height: 1.2;
   color: var(--white);
   margin-bottom: 16px;
@@ -1289,7 +1289,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   box-shadow: 0 24px 60px rgba(0,0,0,0.28);
 }
 .learn-preview-head { display: flex; flex-direction: column; gap: 4px; margin-bottom: 14px; }
-.learn-preview-title { font-family: var(--font-serif); font-size: 22px; font-weight: 700; color: var(--black); }
+.learn-preview-title { font-family: var(--font-serif); font-size: 24.64px; font-weight: 500; color: var(--black); }
 .learn-preview-meta { font-size: 13px; color: var(--gray-600); }
 .learn-preview-bar { height: 6px; border-radius: 999px; background: var(--gray-200); overflow: hidden; margin-bottom: 18px; }
 .learn-preview-bar div { width: 50%; height: 100%; background: var(--navy); border-radius: 999px; }
