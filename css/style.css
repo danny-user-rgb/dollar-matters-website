@@ -1358,11 +1358,10 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .home .section-sub { margin-bottom: 48px; font-size: 17px; }
 .home .learn-promo-lead { font-size: 17px; margin-bottom: 36px; }
 
-/* Matching two-column sections, mirrored for a zigzag */
+/* Matching two-column sections: text on the left, image on the right */
 .home .value-prop-inner,
 .home .learn-promo-inner { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); align-items: center; }
-.home .learn-promo-inner { grid-template-columns: 1.1fr 1fr; }
-.home .learn-shot { order: -1; }
+.home .learn-promo-inner { grid-template-columns: 1fr 1.05fr; }
 
 /* Learn is on white now, so it reads as a quiet section like the others */
 .home .learn-promo { color: var(--gray-800); }
@@ -1383,6 +1382,5 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   .home { --section-pad: 56px; --gap: 36px; }
   .home .glossary-finder { padding: 40px 0; }
   .home .value-prop-inner, .home .learn-promo-inner { grid-template-columns: 1fr; }
-  .home .learn-shot { order: 2; }
   .home .section-sub { margin-bottom: 32px; }
 }
