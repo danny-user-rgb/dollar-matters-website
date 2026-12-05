@@ -836,7 +836,6 @@ const PAGE_TRANSLATIONS = {
     // Hero
     'Financial Literacy': 'Educación Financiera',
     'for Everyone.': 'para Todos.',
-    'Free workshops and online lessons, taught by students, that show young people how money really works.': 'Talleres gratuitos y lecciones en línea, impartidos por estudiantes, que muestran a los jóvenes cómo funciona realmente el dinero.',
     'Learn how we make an impact →': 'Aprende cómo generamos impacto →',
     // Glossary finder
     'Find financial terms by first letter': 'Encuentra términos financieros por letra',
