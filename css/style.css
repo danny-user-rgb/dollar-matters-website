@@ -1203,7 +1203,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 2px;
-    background: var(--navy);
+    background: #071a45;
     padding: 2px;
   }
   .mobile-quick-tile {
