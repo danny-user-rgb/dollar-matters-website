@@ -836,8 +836,6 @@ const PAGE_TRANSLATIONS = {
     // Hero
     'Financial Literacy': 'Educación Financiera',
     'for Everyone.': 'para Todos.',
-    'Dollar Matters is a student-led nonprofit that teaches young people how money works, through free workshops in schools and community centers and free lessons online.': 'Dollar Matters es una organización sin fines de lucro liderada por estudiantes que enseña a los jóvenes cómo funciona el dinero, mediante talleres gratuitos en escuelas y centros comunitarios y lecciones gratuitas en línea.',
-    'Why Dollar Matters →': 'Por qué Dollar Matters →',
     'Learn how we make an impact →': 'Aprende cómo generamos impacto →',
     // Glossary finder
     'Find financial terms by first letter': 'Encuentra términos financieros por letra',
