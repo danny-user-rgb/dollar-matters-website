@@ -1328,3 +1328,61 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .learn-shot { border-radius: 16px; overflow: hidden; background: var(--white); border: 1px solid var(--gray-200); box-shadow: 0 20px 50px rgba(13,45,110,0.14); }
 .learn-shot img { display: block; width: 100%; height: auto; }
 @media (max-width: 900px) { .learn-promo-inner { grid-template-columns: 1fr; gap: 36px; } }
+
+
+/* =========================================
+   HOME PAGE RHYTHM
+   One vertical spacing unit, alternating backgrounds, one heading style,
+   one corner radius, and a zigzag for the two text + image sections.
+   ========================================= */
+.home { --section-pad: 96px; --gap: 64px; --r: 12px; }
+
+/* Alternating backgrounds after the hero: white, soft, white, soft */
+.home .glossary-finder { background: var(--white); padding: 56px 0; border-bottom: 1px solid var(--gray-200); }
+.home .value-prop      { background: var(--off-white); padding: var(--section-pad) 0; }
+.home .learn-promo     { background: var(--white); padding: var(--section-pad) 0; }
+.home .topics-section  { background: var(--off-white); padding: var(--section-pad) 0; }
+
+/* The same heading, lead and spacing in every section */
+.home .value-prop-headline,
+.home .learn-promo-heading,
+.home .section-heading {
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  font-weight: 500;
+  color: var(--navy);
+  margin: 0 0 24px;
+}
+.home .section-heading { margin-bottom: 12px; }
+.home .section-sub { margin-bottom: 48px; font-size: 17px; }
+.home .learn-promo-lead { font-size: 17px; margin-bottom: 36px; }
+
+/* Matching two-column sections, mirrored for a zigzag */
+.home .value-prop-inner,
+.home .learn-promo-inner { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); align-items: center; }
+.home .learn-promo-inner { grid-template-columns: 1.1fr 1fr; }
+.home .learn-shot { order: -1; }
+
+/* Learn is on white now, so it reads as a quiet section like the others */
+.home .learn-promo { color: var(--gray-800); }
+.home .learn-promo-heading { color: var(--navy); }
+
+/* One corner radius for photos, screenshots and cards */
+.home .value-prop-image { border-radius: var(--r); }
+.home .learn-shot { border-radius: var(--r); box-shadow: 0 12px 32px rgba(13,45,110,0.10); }
+.home .topic-card { border-radius: var(--r); background: var(--white); border: 1px solid var(--gray-200); }
+.home .topic-card:hover { border-color: var(--navy); box-shadow: none; transform: none; background: var(--white); }
+.home .topic-icon { background: var(--sky-light); }
+
+/* Body copy: a little larger and darker everywhere on the page */
+.home .value-item p, .home .learn-point p, .home .topic-card p { font-size: 16px; line-height: 1.65; color: var(--gray-800); }
+.home .value-item { margin-bottom: 28px; }
+
+@media (max-width: 900px) {
+  .home { --section-pad: 56px; --gap: 36px; }
+  .home .glossary-finder { padding: 40px 0; }
+  .home .value-prop-inner, .home .learn-promo-inner { grid-template-columns: 1fr; }
+  .home .learn-shot { order: 2; }
+  .home .section-sub { margin-bottom: 32px; }
+}
