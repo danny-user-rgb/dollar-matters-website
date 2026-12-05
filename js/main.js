@@ -862,7 +862,7 @@ const PAGE_TRANSLATIONS = {
     'Short, clear lessons': 'Lecciones cortas y claras',
     "Each lesson takes about five minutes and explains one idea with real examples. A built-in glossary covers every term, and you can listen instead of reading.": 'Cada lección dura unos cinco minutos y explica una idea con ejemplos reales. Un glosario integrado explica cada término, y puedes escuchar en lugar de leer.',
     'Practice that sticks': 'Práctica que se queda',
-    "Three quick questions after every lesson. Get two right and the lesson is marked mastered, so you always know what you've learned.": 'Tres preguntas rápidas después de cada lección. Si aciertas dos, la lección se marca como dominada, así siempre sabes lo que has aprendido.',
+    "Ten quick questions after every lesson. Get seven right and the lesson is marked mastered, so you always know what you've learned.": 'Diez preguntas rápidas después de cada lección. Si aciertas siete, la lección se marca como dominada, así siempre sabes lo que has aprendido.',
     'Pick up where you left off': 'Continúa donde lo dejaste',
     'Your progress, streak and next lesson are saved to your account, so you can start on one device and finish on another.': 'Tu progreso, tu racha y tu próxima lección se guardan en tu cuenta, así puedes empezar en un dispositivo y terminar en otro.',
     'Start learning for free': 'Empieza a aprender gratis',
