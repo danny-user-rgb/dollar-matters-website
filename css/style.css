@@ -448,8 +448,8 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   height: min(90vh, 680px);
   overflow: hidden;
   background: var(--navy);
-  /* Gentle downward arc along the bottom edge */
-  border-radius: 0 0 50% 50% / 0 0 64px 64px;
+  /* Rounded bottom corners */
+  border-radius: 0 0 40px 40px;
 }
 .hero-media { position: absolute; inset: 0; }
 .hero-img-wrapper { display: block; width: 100%; height: 100%; }
@@ -1271,7 +1271,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 
 @media (max-width: 600px) {
   .topics-grid { grid-template-columns: 1fr; }
-  .hero { height: 70vh; border-radius: 0 0 50% 50% / 0 0 28px 28px; }
+  .hero { height: 70vh; border-radius: 0 0 24px 24px; }
   .footer-links-inner { grid-template-columns: 1fr; gap: 28px; }
   .footer-col { width: 100%; }
   .footer-legal-links { justify-content: flex-start; }
