@@ -200,6 +200,10 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   min-height: 200px;
   position: relative;
 }
+.df-what-we-do { background: var(--navy) url(../images/banners/card-what-we-do.webp) center/cover; }
+.df-library    { background: var(--navy) url(../images/banners/card-library.webp) center/cover; }
+.df-partners   { background: var(--navy) url(../images/banners/card-partners.webp) center/cover; }
+.df-about      { background: var(--navy) url(../images/banners/card-about.webp) center/cover; }
 .dropdown-feature::before {
   content: '';
   position: absolute;
@@ -1037,6 +1041,28 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   margin-bottom: 10px;
 }
 .page-hero p { font-size: 16px; color: rgba(255,255,255,0.75); max-width: 560px; }
+
+/* Photo banners: set --banner (and --banner-sm for phones) inline on .page-hero */
+.page-hero.has-photo {
+  position: relative;
+  padding: 104px 0 88px;
+  background-color: var(--navy);
+  background-image: var(--banner);
+  background-size: cover;
+  background-position: center;
+}
+.page-hero.has-photo::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(7,26,69,0.88) 0%, rgba(7,26,69,0.7) 50%, rgba(7,26,69,0.45) 100%);
+}
+.page-hero.has-photo .container { position: relative; }
+.page-hero.has-photo p { color: rgba(255,255,255,0.88); }
+@media (max-width: 700px) {
+  .page-hero.has-photo { background-image: var(--banner-sm, var(--banner)); padding: 72px 0 56px; }
+  .page-hero.has-photo::before { background: rgba(7,26,69,0.78); }
+}
 
 .glossary-page-finder {
   padding: 36px 0 24px;
